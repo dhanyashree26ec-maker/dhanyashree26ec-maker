@@ -11,7 +11,7 @@
 
 ---
 
-## 👩‍💻 About Me
+##   About Me
 
 I'm an Electronics and Communication Engineering student at **Vijaya Vittala Institute of Technology, Bengaluru**, with a strong interest in VLSI design, digital electronics and embedded systems.
 
@@ -21,15 +21,15 @@ Currently, I'm focusing on strengthening my foundation in RTL design, digital de
 
 I believe in learning by doing, improving through experimentation, and developing skills that can be applied to real-world engineering problems.
 
-- 🎓 Electronics & Communication Engineering Student
-- 💻 Interested in VLSI Design, RTL Design and Embedded Systems
-- 🔧 Practicing Verilog HDL and digital circuit implementation
-- 📊 Exploring simulation, synthesis and hardware design workflows
-- 🚀 Always interested in learning new technologies and working on practical projects
+-  Electronics & Communication Engineering Student
+-  Interested in VLSI Design, RTL Design and Embedded Systems
+-  Practicing Verilog HDL and digital circuit implementation
+-  Exploring simulation, synthesis and hardware design workflows
+-  Always interested in learning new technologies and working on practical projects
 
 ---
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 ### Hardware Description & Digital Design
 - Verilog HDL
@@ -37,7 +37,6 @@ I believe in learning by doing, improving through experimentation, and developin
 - Combinational Logic Circuits
 - Sequential Logic Fundamentals
 - RTL Design Fundamentals
-- Basic FPGA Design Flow
 
 ### VLSI & Design Tools
 - ModelSim – RTL Simulation and Waveform Analysis
@@ -57,7 +56,7 @@ I believe in learning by doing, improving through experimentation, and developin
 
 ---
 
-## 💻 Projects
+##  Projects
 
 ### 1. Verilog HDL – Digital Design Practice
 
@@ -80,7 +79,7 @@ A hands-on project repository focused on implementing and verifying fundamental 
 - Functional simulation
 - Waveform verification
 - RTL schematic analysis
-- Synthesis and FPGA resource utilization
+- Synthesis
 
 ### 2. Real-Time Sign Language Recognition System Using Optimized Machine Learning
 
@@ -130,12 +129,12 @@ I enjoy working on technical challenges, collaborating with people and continuou
 
 ---
 
-## 🎯 Career Interests
+##  Career Interests
 
 I'm interested in exploring opportunities in:
 
-- RTL Design Engineering
-- VLSI Design Engineering
+- Physical Design Engineering
+- Design Verification Engineering
 - Digital Design Engineering
 - Embedded Systems Engineering
 
@@ -143,7 +142,7 @@ My long-term goal is to build a career in the semiconductor and electronics indu
 
 ---
 
-## 🤝 Let's Connect!
+##  Let's Connect!
 
 I'm open to connecting with engineering students, professionals, recruiters and people working in the semiconductor and electronics industry.
 
