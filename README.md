@@ -99,7 +99,7 @@ The system recognizes selected hand gestures and displays the corresponding text
 
 ---
 
-## 📚 Currently Learning
+##  Currently Learning
 
 I'm continuously working on improving my technical foundation in:
 
@@ -116,7 +116,7 @@ My current goal is to gain stronger practical knowledge of digital design and pr
 
 ---
 
-## 💡 Strengths & Interests
+##  Strengths & Interests
 
 - Logical Thinking and Problem Solving
 - Communication Skills
